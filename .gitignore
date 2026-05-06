@@ -1,0 +1,5 @@
+/roundabout-go
+/bin/
+/dist/
+*.test
+coverage.out
